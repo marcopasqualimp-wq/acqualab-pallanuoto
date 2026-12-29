@@ -1,0 +1,62 @@
+name: Proponi un miglioramento
+description: Suggerisci una funzione o un cambiamento per AcquaLab Pallanuoto
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+    - type: markdown
+    attributes:
+      value: |
+        Grazie per l'idea.
+
+        **Non inserire nomi, foto o dati personali di minori.** I suggerimenti potranno essere utilizzati per migliorare AcquaLab Pallanuoto.
+
+    - type: dropdown
+    id: chi-la-userebbe
+    attributes:
+      label: Chi userebbe questa funzione?
+      options:
+                - Coach
+                - Ragazzi
+                - Genitori
+                - Società sportiva
+                - Tutti
+    validations:
+      required: true
+
+    - type: textarea
+    id: problema
+    attributes:
+      label: Che problema ti risolverebbe?
+      description: Parti dalla situazione concreta, non dalla soluzione tecnica.
+      placeholder: "Esempio: a fine partita devo ricordare a memoria chi ha fatto gli assist"
+    validations:
+      required: true
+
+    - type: textarea
+    id: proposta
+    attributes:
+      label: Come la immagini?
+      description: Descrivi cosa vorresti vedere o poter fare nell'app.
+      placeholder: "Esempio: un pulsante rapido accanto al nome di ogni atleta"
+    validations:
+      required: true
+
+    - type: textarea
+    id: esempio
+    attributes:
+      label: Raccontaci una situazione reale
+      description: Facoltativo. Non usare nomi o dati personali di minori.
+      placeholder: "Esempio: durante una partita molto combattuta il coach non riesce a segnare tutto"
+    validations:
+      required: false
+
+    - type: dropdown
+    id: priorita
+    attributes:
+      label: Quanto ti aiuterebbe?
+      options:
+                - Mi aiuterebbe molto
+                - Sarebbe utile
+                - È solo un'idea
+    validations:
+      required: true
