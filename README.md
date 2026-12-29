@@ -41,9 +41,9 @@ AcquaLab Pallanuoto è in fase di sviluppo e test. Le funzioni possono cambiare 
 
 Hai trovato un problema o vuoi proporre un miglioramento?
 
-Apri una segnalazione nella scheda **Issues** di questa repository. Racconta cosa stavi facendo, cosa ti aspettavi e cosa è successo.
+[Invia un feedback](https://github.com/marcopasqualimp-wq/acqualab-pallanuoto/issues/new/choose)
 
-Non inserire nelle segnalazioni nomi, foto o dati personali di minori.
+Scegli il modulo guidato più adatto: le segnalazioni arrivano già ordinate e complete.
 
 ## Privacy
 
@@ -54,3 +54,9 @@ Il progetto è pensato per ridurre al minimo i dati dei ragazzi: niente cognomi,
 La demo può essere provata per conoscere il progetto. Codice sorgente, nome e design restano di proprietà dell'autore e non possono essere copiati, ridistribuiti, rinominati o venduti senza autorizzazione.
 
 Feedback e suggerimenti sono benvenuti e potranno essere utilizzati per migliorare AcquaLab Pallanuoto.
+
+## Sostieni il progetto
+
+Se AcquaLab Pallanuoto ti è utile e vuoi sostenere il suo sviluppo, puoi offrirmi un caffè:
+
+[☕ Offrimi un caffè](https://buymeacoffee.com/marcopasqu9)
