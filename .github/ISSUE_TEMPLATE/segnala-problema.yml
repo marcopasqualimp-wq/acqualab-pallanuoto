@@ -1,0 +1,61 @@
+name: Segnala un problema
+description: Raccontaci cosa non ha funzionato nella demo di AcquaLab Pallanuoto
+title: "[Problema] "
+labels: ["bug"]
+body:
+    - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione.
+
+        **Non inserire nomi, foto o dati personali di minori.** Se alleghi uno screenshot, usa dati fittizi oppure oscura le informazioni personali.
+
+    - type: dropdown
+    id: sezione
+    attributes:
+      label: In quale sezione è successo?
+      options:
+                - Home squadra
+                - Rosa
+                - Scheda atleta
+                - Inserimento partita
+                - Allenamenti e test
+                - Formazione
+                - Accesso
+                - Altro
+    validations:
+      required: true
+
+    - type: textarea
+    id: cosa-stavi-facendo
+    attributes:
+      label: Cosa stavi facendo?
+      description: Descrivi i passaggi che hai seguito prima del problema.
+      placeholder: "Esempio: ho aperto la scheda di un atleta e ho cliccato su Statistiche"
+    validations:
+      required: true
+
+    - type: textarea
+    id: cosa-ti-aspettavi
+    attributes:
+      label: Cosa ti aspettavi che succedesse?
+      placeholder: "Esempio: pensavo di vedere il grafico a stella aggiornato"
+    validations:
+      required: true
+
+    - type: textarea
+    id: cosa-e-successo
+    attributes:
+      label: Cosa è successo invece?
+      description: Riporta eventuali messaggi di errore, senza dati personali.
+      placeholder: "Esempio: la pagina è rimasta vuota"
+    validations:
+      required: true
+
+    - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo e browser
+      placeholder: "Esempio: telefono Android con Chrome, iPhone con Safari, computer con Edge"
+    validations:
+      required: false
